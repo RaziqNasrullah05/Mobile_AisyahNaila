@@ -1,0 +1,52 @@
+name: myshop
+description: "Cutie Shop - Aplikasi Mobile Katalog Produk bertema kawaii"
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6             # State management & routing
+  sqflite: ^2.3.0          # Database lokal SQLite
+  path: ^1.8.3             # Utility path database & file
+  path_provider: ^2.1.6    # Lokasi folder dokumen aplikasi (DB & gambar produk)
+  intl: ^0.19.0            # Format mata uang Rupiah
+  image_picker: ^1.1.2     # Pilih gambar produk dari galeri
+  crypto: ^3.0.5           # Hash password (SHA-256)
+  shared_preferences: ^2.3.2 # Sesi "Ingat saya"
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  # Font di-bundle langsung (bukan google_fonts) supaya app tetap
+  # 100% offline sesuai arsitektur Cutie Shop. Sumber: Google Fonts,
+  # lisensi SIL OFL 1.1 (lihat assets/fonts/OFL-*.txt).
+  fonts:
+    - family: Baloo2        # Font judul: gemuk & membulat (kawaii)
+      fonts:
+        - asset: assets/fonts/Baloo2-400.ttf
+          weight: 400
+        - asset: assets/fonts/Baloo2-600.ttf
+          weight: 600
+        - asset: assets/fonts/Baloo2-800.ttf
+          weight: 800
+    - family: Quicksand     # Font isi: rounded, enak dibaca
+      fonts:
+        - asset: assets/fonts/Quicksand-400.ttf
+          weight: 400
+        - asset: assets/fonts/Quicksand-500.ttf
+          weight: 500
+        - asset: assets/fonts/Quicksand-600.ttf
+          weight: 600
+        - asset: assets/fonts/Quicksand-700.ttf
+          weight: 700
